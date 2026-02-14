@@ -1,0 +1,68 @@
+{
+  "personal": {
+    "name": "Sanket Kharat",
+    "role": "Full Stack Developer",
+    "description": "Reactjs | Nextjs | Typescript | Nodejs | PostgreSQL",
+    "avatar": "",
+    "location": "Pune, India",
+    "email": "sanketkharat28@gmail.com",
+    "socials": [
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/sanketkharat28"
+      },
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sanketkharat/"
+      }
+    ]
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I’m a Full-Stack Developer building modern web applications with React, TypeScript, and Node.js. I enjoy breaking down complex problems and have solved 500+ DSA problems, strengthening my focus on performance and clean architecture.",
+    "resume": "https://drive.google.com/file/d/1AfANa7CbFPdApAl3FTF4fH4vbTRJaWDy/view?usp=sharing"
+  },
+  "projects": [
+    {
+      "title": "AI Resume Analyser",
+      "description": "AI-powered resume analysis tool that evaluates ATS compatibility, matches resumes with job descriptions, and provides smart improvement suggestions.",
+      "tags": ["React", "TypeScript", "TailwindCSS"],
+      "image": "/assets/airesumehomepagenew.png",
+      "url": "",
+      "github": "https://github.com/sanketkharat28/ai_resume_analyzer",
+      "url" : "https://puter.com/app/airesumeanalyser-2"
+    },
+    {
+      "title": "PlayChess",
+      "description": "Developed a full-stack chess platform with React.js, TypeScript, Nodejs enabling real-time multiplayer matches with a responsive, dynamic UI.",
+      "tags": ["React", "TypeScript", "Nodejs"],
+      "image": "/assets/chessHomepage.jpg",
+      "url": "",
+      "github": "https://github.com/sanketkharat28/playchessV1",
+      "url" : "https://play-chess-ebon.vercel.app/"
+    }
+  ],
+  "skills": [
+    { "name": "React" },
+    { "name": "Nextjs" },
+    { "name": "Nodejs" },
+    { "name": "Typescript" },
+    { "name": "JavaScript" },
+    { "name": "TailwindCSS" },
+    { "name": "Expressjs" },
+    { "name": "C++" },
+    { "name": "Java" },
+    { "name": "Python" },
+    { "name": "PostgreSQL" },
+    { "name": "MongoDB" },
+    { "name": "Prisma" },
+    { "name": "Postman" },
+    { "name": "Docker" },
+    { "name": "Git" },
+    { "name": "GitHub" },
+    { "name": "AWS EC2" },
+    { "name": "HTML5" },
+    { "name": "CSS3" }
+  ]
+  
+}
